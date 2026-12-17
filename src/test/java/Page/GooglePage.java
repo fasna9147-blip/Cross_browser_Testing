@@ -14,7 +14,7 @@ public class GooglePage {
 	
 	public void openGoogle() {
 		
-		driver.get("https://www.google.com/");
+		driver.get("https://opensource-demo.orangehrmlive.com/web/index.php/auth/login");
 		
 	}
 	public String getPageTitle() {
