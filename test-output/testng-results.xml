@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-14T02:57:38 GMT-08:00" name="Cross Browser Suite" finished-at="2026-12-14T02:58:17 GMT-08:00" duration-ms="38782">
+    <groups>
+    </groups>
+    <test started-at="2026-12-14T02:57:38 GMT-08:00" name="Chrome Test" finished-at="2026-12-14T02:57:45 GMT-08:00" duration-ms="6363">
+      <class name="test.testPage">
+        <test-method is-config="true" signature="openBrowser(java.lang.String)[pri:0, instance:test.testPage@2f7298b]" started-at="2026-12-14T02:57:38 GMT-08:00" name="openBrowser" finished-at="2026-12-14T02:57:43 GMT-08:00" duration-ms="4761" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openBrowser -->
+        <test-method signature="OpenGoogle()[pri:0, instance:test.testPage@2f7298b]" started-at="2026-12-14T02:57:43 GMT-08:00" name="OpenGoogle" finished-at="2026-12-14T02:57:44 GMT-08:00" duration-ms="1161" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- OpenGoogle -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:test.testPage@2f7298b]" started-at="2026-12-14T02:57:44 GMT-08:00" name="closeBrowser" finished-at="2026-12-14T02:57:45 GMT-08:00" duration-ms="365" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- test.testPage -->
+    </test> <!-- Chrome Test -->
+    <test started-at="2026-12-14T02:57:45 GMT-08:00" name="Edge Test" finished-at="2026-12-14T02:58:17 GMT-08:00" duration-ms="32345">
+      <class name="test.testPage">
+        <test-method is-config="true" signature="openBrowser(java.lang.String)[pri:0, instance:test.testPage@436813f3]" started-at="2026-12-14T02:57:45 GMT-08:00" name="openBrowser" finished-at="2026-12-14T02:58:12 GMT-08:00" duration-ms="26768" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openBrowser -->
+        <test-method signature="OpenGoogle()[pri:0, instance:test.testPage@436813f3]" started-at="2026-12-14T02:58:12 GMT-08:00" name="OpenGoogle" finished-at="2026-12-14T02:58:14 GMT-08:00" duration-ms="2770" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- OpenGoogle -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:test.testPage@436813f3]" started-at="2026-12-14T02:58:14 GMT-08:00" name="closeBrowser" finished-at="2026-12-14T02:58:17 GMT-08:00" duration-ms="2797" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- test.testPage -->
+    </test> <!-- Edge Test -->
+  </suite> <!-- Cross Browser Suite -->
+</testng-results>

@@ -1,0 +1,41 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<!-- The line above tells TestNG which rules (DTD) this XML file follows. -->
+
+<!--
+    This is the TestNG configuration file.
+    It tells TestNG WHAT tests to run and HOW to run them.
+    Here we run the same test class on two browsers: Chrome and Edge.
+-->
+
+<!-- A "suite" is the top-level group that holds all our tests. -->
+<suite name="Cross Browser Suite">
+
+    <!-- First test: runs GoogleTest using the Chrome browser -->
+    <test name="Chrome Test">
+
+        <!-- Sends the value "chrome" to the test code.
+             In Java, it is read with @Parameters("browser") -->
+        <parameter name="browser" value="chrome"/>
+
+        <!-- List of test classes to run for this test -->
+        <classes>
+            <!-- Format: packageName.ClassName -->
+            <class name="test.testPage"/>
+        </classes>
+
+    </test>
+
+    <!-- Second test: runs the SAME GoogleTest, but using the Edge browser -->
+    <test name="Edge Test">
+
+        <!-- Sends the value "edge" to the test code this time -->
+        <parameter name="browser" value="edge"/>
+
+        <!-- Same test class as above, so we test it on a different browser -->
+        <classes>
+            <class name="test.testPage"/>
+        </classes>
+
+    </test>
+
+</suite>
